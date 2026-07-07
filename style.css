@@ -1,0 +1,193 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+
+.flex-container,
+.flex-item-2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.flex-container{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    padding:15px 40px;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+
+.flex-item-2{
+    gap:35px;
+}
+.flex-item-2 a{
+    text-decoration:none;
+    color:black;
+    padding:8px 12px;
+}
+
+.flex-item-2 a:hover{
+    background:#ddd;
+}
+/* Hero */
+html{
+    scroll-behavior:smooth;
+}
+.hero-image{
+    margin-top:60px;
+    height:100vh;
+
+    background-image:url("https://www.w3schools.com/w3images/hamburger.jpg");
+    background-position:center;
+    background-size:cover;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:flex-end;
+
+    padding:30px;
+}
+
+.hero-text{
+    font-size:38px;
+    color:#666;
+    letter-spacing:4px;
+}
+/* About */
+
+.about-container,
+.menu-container{
+    width:80%;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.about-image,
+.about-content,
+.menu-content,
+.menu-image{
+    flex:1;
+}
+
+.about-image img,
+.menu-image img{
+    width:100%;
+    display:block;
+}
+
+.about-content h2{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.about-content h4{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+/* Menu */
+
+.menu-container{
+    width:80%;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;   /* center ki jagah flex-start */
+    gap:60px;
+}
+
+.menu-content,
+.menu-image{
+    flex:1;
+}
+
+.menu-image img{
+    width:100%;
+}
+
+.menu-item{
+    margin-top:30px;
+}
+
+/* Contact */
+
+.contact-container{
+    width:80%;
+    margin:80px auto;
+}
+
+.contact-container h2{
+    margin-bottom:30px;
+}
+
+.contact-container p{
+    margin-bottom:20px;
+}
+
+.address{
+    color:steelblue;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-bottom:1px solid lightgray;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 20px;
+    border:none;
+    background:#ddd;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#bbb;
+}
+
+hr{
+    width:80%;
+    margin:auto;
+}
+/* Footer */
+
+.footer{
+    text-align:center;
+    background:#f1f1f1;
+    padding:40px 0;
+    margin-top:80px;
+}
+
+.footer p{
+    margin:0;
+    font-size:16px;
+}
+
+.footer a{
+    color:black;
+}
+
+.footer a:hover{
+    color:green;
+}
